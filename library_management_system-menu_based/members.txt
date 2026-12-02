@@ -1,0 +1,3 @@
+1|john snow|1234509876|john@gmail.com
+2|denarys |12309876|targareyan@gmail.com
+3|jack|0987987987|reacher@gmail.com

@@ -1,0 +1,6 @@
+1|c++ programming|bjarne storustrup|programming|965432108|0
+2|english|bilal|language|945687918|1
+3|urdu poetry|ahmad faraz|poetry|12345678987|1
+4|quran|allah|islamic|123789456|1
+5|AI|Daniel Craig|science|12345678910|1
+6|geography|geologist|geology|1325476981110|1
